@@ -1,15 +1,71 @@
-# CMS Inventory · Actualizaciones
+# CMS Inventory
 
-Este repositorio publica las versiones oficiales de **CMS Inventory** para que la aplicación pueda avisar de las novedades y actualizarse de forma segura.
+**Todo lo que tienes, dónde está y cuánto te queda. En tu ordenador y solo tuyo.**
 
-- Aquí solo hay instaladores y parches **firmados digitalmente** por CMS Systems.
-- La aplicación comprueba la firma y la huella (SHA-256) de cada archivo antes de instalar nada; si algo no coincide, lo descarta.
-- No contiene código fuente, claves ni datos de ningún cliente.
+CMS Inventory pone orden en tu casa, tu taller o tu negocio. Lo instalas en un ordenador y lo usas desde él, desde la tableta o desde el móvil, conectados a tu misma red. Tus datos no pasan por ninguna nube.
 
-¿Necesitas ayuda? Escríbenos desde **Ayuda y soporte** dentro de la aplicación.
+### [Descargar para Windows](../../releases/latest)
+
+Windows 10 u 11, de 64 bits. Incluye 7 días de prueba del plan Startup, sin tarjeta.
+La versión para Ubuntu llegará en una próxima publicación.
+
+## Qué puedes hacer
+
+- **Encontrar cualquier cosa en segundos.** La búsqueda te entiende aunque no escribas el nombre exacto.
+- **Enterarte antes de que algo se acabe.** Recibes avisos de existencias y una lista de compra ya preparada.
+- **Preguntarle a CMS Cortex, tu asistente.** «¿Qué me falta?», «¿Dónde están las tijeras?». Responde con tus datos y te lleva a la pantalla que buscas. También puedes hablarle por el micrófono si tienes las manos ocupadas.
+- **Trabajar en equipo.** Cada persona entra con su cuenta y ve solo lo que le corresponde.
+- **Trabajar con tranquilidad.** Tus datos se guardan cifrados y las copias de seguridad se hacen solas.
+- **Traer lo que ya tienes.** Importa tu lista de Excel y empieza con todo dentro.
+
+## Planes
+
+| | **Hogar** | **Startup** | **Enterprise** |
+|---|---|---|---|
+| Pensado para | Casa y uso personal | Pequeños negocios y talleres | Empresas con varios equipos |
+| Dispositivos | 2 | 10 | 60 |
+| Cuentas | 3 | 25 | Sin límite práctico |
+| Roles a medida | No | Sí | Sí |
+| Soporte | Respuesta en 72 h | Respuesta en 24 h | Respuesta en 4 h |
+
+Puedes contratarlos por 1, 3 o 6 meses, 1 año o para siempre. La renovación nunca es automática y tus datos se conservan aunque tu plan termine.
+
+## Cómo empezar
+
+1. Descarga el instalador de Windows y ábrelo.
+2. Sigue el asistente: pone nombre a tu inventario y te enseña cada pantalla.
+3. Añade tu primer artículo o importa tu Excel.
+
+¿Necesitas ayuda? Escríbenos desde la aplicación, en **Ayuda y soporte**.
 
 ---
 
-# CMS Inventory · Updates
+## Para quien quiera los detalles técnicos
 
-Official, digitally signed releases of **CMS Inventory**. The app verifies the signature and SHA-256 of every file before installing anything. No source code, keys or customer data are stored here.
+- **Arquitectura:** aplicación de escritorio (Electron) con servidor local. Los demás dispositivos entran por HTTPS en tu red, con sesión y permisos por rol comprobados en el servidor.
+- **Datos:** base de datos SQLCipher (AES-256), con la clave protegida por el sistema operativo. Las copias de seguridad se verifican automáticamente.
+- **Inteligencia artificial local:** Qwen3 1.7B para conversar y Whisper para pasar la voz a texto. Ambos van en el instalador y funcionan sin conexión.
+- **Actualizaciones:** firmadas con Ed25519 y comprobadas con SHA-256 antes de instalarse, con copia de seguridad previa y vuelta atrás si algo falla.
+- **Integridad:** la aplicación revisa sus propios archivos al arrancar.
+- **Comprobar tu descarga:** cada publicación incluye `SHA256SUMS.txt`. En PowerShell: `Get-FileHash .\archivo.exe`
+- **Requisitos:** 8 GB de memoria y 6 GB libres recomendados.
+
+Este repositorio publica los instaladores oficiales. El código de la aplicación no es público. GitHub añade por su cuenta los archivos «Source code», que solo contienen esta página.
+
+---
+
+## In English
+
+**Everything you own, where it is and how much is left. On your computer, and only yours.**
+
+CMS Inventory brings order to your home, workshop or business. Install it on one computer and use it from there, your tablet or your phone, on the same network. Your data never goes through a cloud.
+
+- Find anything in seconds, even if you don't type the exact name.
+- Get a warning before something runs out, with a ready-made shopping list.
+- Ask CMS Cortex, your built-in assistant, by typing or by voice. It works offline.
+- Work as a team, with an account and permissions for each person.
+- Encrypted data and automatic backups.
+
+[**Download for Windows**](../../releases/latest) (10 or 11, 64-bit), with a 7-day trial of the Startup plan and no card required. The Ubuntu version will follow in a later release.
+
+© CMS Systems · Soluciones digitales
