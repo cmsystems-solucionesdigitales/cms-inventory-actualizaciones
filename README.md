@@ -1,6 +1,6 @@
 # CMS Inventory
 
-**Todo lo que tienes, dónde está y cuánto te queda. En tu ordenador y solo tuyo.**
+**Gestión de inventario para el hogar, el taller y la empresa, con los datos en tu propio equipo.**
 
 CMS Inventory pone orden en tu casa, tu taller o tu negocio. Lo instalas en un ordenador y lo usas desde él, desde la tableta o desde el móvil, conectados a tu misma red. Tus datos no pasan por ninguna nube.
 
@@ -56,7 +56,7 @@ Este repositorio publica los instaladores oficiales. El código de la aplicació
 
 ## In English
 
-**Everything you own, where it is and how much is left. On your computer, and only yours.**
+**Inventory management for homes, workshops and businesses, with your data on your own computer.**
 
 CMS Inventory brings order to your home, workshop or business. Install it on one computer and use it from there, your tablet or your phone, on the same network. Your data never goes through a cloud.
 
