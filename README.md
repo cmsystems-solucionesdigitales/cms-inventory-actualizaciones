@@ -4,10 +4,12 @@
 
 CMS Inventory pone orden en tu casa, tu taller o tu negocio. Lo instalas en un ordenador y lo usas desde él, desde la tableta o desde el móvil, conectados a tu misma red. Tus datos no pasan por ninguna nube.
 
-### [Descargar para Windows](../../releases/latest)
+### [Descargar para Windows o Ubuntu](../../releases/latest)
 
-Windows 10 u 11, de 64 bits. Incluye 7 días de prueba del plan Startup, sin tarjeta.
-La versión para Ubuntu llegará en una próxima publicación.
+- **Windows 10 u 11**, de 64 bits: el archivo terminado en `.exe`.
+- **Ubuntu 22.04 o posterior**, de 64 bits: el archivo terminado en `.deb`.
+
+Las dos versiones tienen las mismas funciones e incluyen 7 días de prueba del plan Startup, sin tarjeta.
 
 ## Qué puedes hacer
 
@@ -32,7 +34,7 @@ Puedes contratarlos por 1, 3 o 6 meses, 1 año o para siempre. La renovación nu
 
 ## Cómo empezar
 
-1. Descarga el instalador de Windows y ábrelo.
+1. Descarga el instalador de tu sistema y ábrelo. En Ubuntu, haz clic derecho sobre el archivo y elige abrirlo con el Centro de aplicaciones, o instálalo desde el terminal con `sudo apt install ./` seguido del nombre del archivo.
 2. Sigue el asistente: pone nombre a tu inventario y te enseña cada pantalla.
 3. Añade tu primer artículo o importa tu Excel.
 
@@ -47,7 +49,7 @@ Puedes contratarlos por 1, 3 o 6 meses, 1 año o para siempre. La renovación nu
 - **Inteligencia artificial local:** Qwen3 1.7B para conversar y Whisper para pasar la voz a texto. Ambos van en el instalador y funcionan sin conexión.
 - **Actualizaciones:** firmadas con Ed25519 y comprobadas con SHA-256 antes de instalarse, con copia de seguridad previa y vuelta atrás si algo falla.
 - **Integridad:** la aplicación revisa sus propios archivos al arrancar.
-- **Comprobar tu descarga:** cada publicación incluye `SHA256SUMS.txt`. En PowerShell: `Get-FileHash .\archivo.exe`
+- **Comprobar tu descarga:** cada publicación incluye `SHA256SUMS.txt`. En Windows: `Get-FileHash .\archivo.exe`. En Ubuntu: `sha256sum archivo.deb`
 - **Requisitos:** 8 GB de memoria y 6 GB libres recomendados.
 
 Este repositorio publica los instaladores oficiales. El código de la aplicación no es público. GitHub añade por su cuenta los archivos «Source code», que solo contienen esta página.
@@ -66,6 +68,6 @@ CMS Inventory brings order to your home, workshop or business. Install it on one
 - Work as a team, with an account and permissions for each person.
 - Encrypted data and automatic backups.
 
-[**Download for Windows**](../../releases/latest) (10 or 11, 64-bit), with a 7-day trial of the Startup plan and no card required. The Ubuntu version will follow in a later release.
+[**Download for Windows or Ubuntu**](../../releases/latest): Windows 10 or 11 (`.exe`) and Ubuntu 22.04 or later (`.deb`), both 64-bit and with the same features. Includes a 7-day trial of the Startup plan, no card required.
 
 © CMS Systems · Soluciones digitales
