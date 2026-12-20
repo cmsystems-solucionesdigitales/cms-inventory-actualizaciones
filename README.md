@@ -18,7 +18,7 @@ Las dos versiones tienen las mismas funciones e incluyen 7 días de prueba del p
 - **Preguntarle a CMS Cortex, tu asistente.** «¿Qué me falta?», «¿Dónde están las tijeras?». Responde con tus datos y te lleva a la pantalla que buscas. También puedes hablarle por el micrófono si tienes las manos ocupadas.
 - **Trabajar en equipo.** Cada persona entra con su cuenta y ve solo lo que le corresponde.
 - **Trabajar con tranquilidad.** Tus datos se guardan cifrados y las copias de seguridad se hacen solas.
-- **Traer lo que ya tienes.** Importa tu lista de Excel y empieza con todo dentro.
+- **Traer lo que ya tienes.** Importa tu lista de Excel, LibreOffice, CSV o el archivo que exporta tu programa actual, y empieza con todo dentro.
 
 ## Planes
 
@@ -45,7 +45,7 @@ Puedes contratarlos por 1, 3 o 6 meses, 1 año o para siempre. La renovación nu
 ## Para quien quiera los detalles técnicos
 
 - **Arquitectura:** aplicación de escritorio (Electron) con servidor local. Los demás dispositivos entran por HTTPS en tu red, con sesión y permisos por rol comprobados en el servidor.
-- **Datos:** base de datos SQLCipher (AES-256), con la clave protegida por el sistema operativo. Las copias de seguridad se verifican automáticamente.
+- **Datos:** base de datos SQLCipher (AES-256) y fotos y documentos cifrados con AES-256-GCM, con la clave protegida por el sistema operativo. Las copias de seguridad se verifican automáticamente.
 - **Inteligencia artificial local:** Qwen3 1.7B para conversar y Whisper para pasar la voz a texto. Ambos van en el instalador y funcionan sin conexión.
 - **Actualizaciones:** firmadas con Ed25519 y comprobadas con SHA-256 antes de instalarse, con copia de seguridad previa y vuelta atrás si algo falla.
 - **Integridad:** la aplicación revisa sus propios archivos al arrancar.
