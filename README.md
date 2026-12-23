@@ -16,6 +16,7 @@ Las dos versiones tienen las mismas funciones e incluyen 7 días de prueba del p
 - **Encontrar cualquier cosa en segundos.** La búsqueda te entiende aunque no escribas el nombre exacto.
 - **Enterarte antes de que algo se acabe.** Recibes avisos de existencias y una lista de compra ya preparada.
 - **Preguntarle a CMS Cortex, tu asistente.** «¿Qué me falta?», «¿Dónde están las tijeras?». Responde con tus datos y te lleva a la pantalla que buscas. También puedes hablarle por el micrófono si tienes las manos ocupadas.
+- **Aprender sin manuales.** 177 tutoriales animados y una ayuda por situaciones que te dice qué hacer en cada caso.
 - **Trabajar en equipo.** Cada persona entra con su cuenta y ve solo lo que le corresponde.
 - **Trabajar con tranquilidad.** Tus datos se guardan cifrados y las copias de seguridad se hacen solas.
 - **Traer lo que ya tienes.** Importa tu lista de Excel, LibreOffice, CSV o el archivo que exporta tu programa actual, y empieza con todo dentro.
